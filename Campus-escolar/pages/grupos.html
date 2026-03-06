@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupos - Campus Virtual</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/social.css">
+    <link rel="stylesheet" href="../assets/css/grupos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="social-container">
+        <!-- Header -->
+        <header class="social-header">
+            <div class="header-left">
+                <a href="social.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+            </div>
+            <div class="header-center">
+                <input type="text" id="pesquisaGrupos" placeholder="Pesquisar grupos..." class="search-input" aria-label="Pesquisar grupos">
+            </div>
+            <div class="header-right">
+                <div class="theme-toggle">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                </div>
+                <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                    <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-menu">
+                    <img src="./img/user.avif" class="user-avatar" alt="Utilizador">
+                    <div class="user-dropdown">
+                        <span id="userName">Carregando...</span>
+                        <button id="logoutBtn">Sair</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Conteúdo Principal -->
+        <main class="grupos-main">
+            <!-- Sidebar Esquerda -->
+            <aside class="left-sidebar">
+                <nav>
+                    <ul>
+                        <li><a href="social.html"><i class="uil uil-home"></i> Feed</a></li>
+                        <li><a href="perfil.html"><i class="uil uil-user"></i> Meu Perfil</a></li>
+                        <li><a href="mensagens.html"><i class="uil uil-message"></i> Mensagens</a></li>
+                        <li><a href="grupos.html" class="active"><i class="uil uil-users-alt"></i> Grupos</a></li>
+                        <li><a href="configuracoes.html"><i class="uil uil-setting"></i> Configurações</a></li>
+                        <li><a href="dashboard.html"><i class="uil uil-dashboard"></i> Dashboard</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Área central: Lista de Grupos -->
+            <section class="grupos-area">
+                <div class="grupos-header">
+                    <h2>Meus Grupos</h2>
+                    <button type="button" class="btn-criar-grupo" id="abrirModalGrupo">
+                        <i class="uil uil-plus"></i> Criar Grupo
+                    </button>
+                </div>
+                <div class="grupos-lista" id="gruposLista">
+                    <article class="grupo-card" data-nome="Grupo de Estudos - Matemática" data-desc="Discussões, dúvidas e materiais de apoio para matemática.">
+                        <div class="grupo-card-icon"><i class="uil uil-users-alt"></i></div>
+                        <h3>Grupo de Estudos - Matemática</h3>
+                        <p>Discussões, dúvidas e materiais de apoio para matemática.</p>
+                        <span class="grupo-membros"><i class="uil uil-user"></i> 24 membros</span>
+                        <button type="button" class="btn-entrar entrar-grupo"><i class="uil uil-sign-in-alt"></i> Entrar</button>
+                    </article>
+                    <article class="grupo-card" data-nome="Clube de Programação" data-desc="Participe de desafios, projetos e eventos de programação.">
+                        <div class="grupo-card-icon"><i class="uil uil-code-branch"></i></div>
+                        <h3>Clube de Programação</h3>
+                        <p>Participe de desafios, projetos e eventos de programação.</p>
+                        <span class="grupo-membros"><i class="uil uil-user"></i> 18 membros</span>
+                        <button type="button" class="btn-entrar entrar-grupo"><i class="uil uil-sign-in-alt"></i> Entrar</button>
+                    </article>
+                    <article class="grupo-card" data-nome="Literatura e Redação" data-desc="Clube de leitura e produção de textos.">
+                        <div class="grupo-card-icon"><i class="uil uil-book-open"></i></div>
+                        <h3>Literatura e Redação</h3>
+                        <p>Clube de leitura e produção de textos.</p>
+                        <span class="grupo-membros"><i class="uil uil-user"></i> 12 membros</span>
+                        <button type="button" class="btn-entrar entrar-grupo"><i class="uil uil-sign-in-alt"></i> Entrar</button>
+                    </article>
+                    <article class="grupo-card" data-nome="Preparação para Exames" data-desc="Material e dicas para provas e testes finais.">
+                        <div class="grupo-card-icon"><i class="uil uil-graduation-cap"></i></div>
+                        <h3>Preparação para Exames</h3>
+                        <p>Material e dicas para provas e testes finais.</p>
+                        <span class="grupo-membros"><i class="uil uil-user"></i> 31 membros</span>
+                        <button type="button" class="btn-entrar entrar-grupo"><i class="uil uil-sign-in-alt"></i> Entrar</button>
+                    </article>
+                    <article class="grupo-card" data-nome="Idiomas" data-desc="Prática de inglês e francês entre alunos.">
+                        <div class="grupo-card-icon"><i class="uil uil-language"></i></div>
+                        <h3>Idiomas</h3>
+                        <p>Prática de inglês e francês entre alunos.</p>
+                        <span class="grupo-membros"><i class="uil uil-user"></i> 15 membros</span>
+                        <button type="button" class="btn-entrar entrar-grupo"><i class="uil uil-sign-in-alt"></i> Entrar</button>
+                    </article>
+                </div>
+                <p class="grupos-vazios" id="gruposVazios" style="display: none;">Nenhum grupo encontrado. Crie um novo ou ajuste a pesquisa.</p>
+            </section>
+
+            <!-- Sidebar Direita -->
+            <aside class="right-sidebar">
+                <section class="sidebar-section">
+                    <h2>Grupos Populares</h2>
+                    <ul class="group-list">
+                        <li><i class="uil uil-users-alt"></i><span>Grupo de Estudos - <small>Matemática</small></span></li>
+                        <li><i class="uil uil-code-branch"></i><span>Clube de Programação</span></li>
+                        <li><i class="uil uil-book-open"></i><span>Literatura e Redação</span></li>
+                        <li><i class="uil uil-graduation-cap"></i><span>Preparação para Exames</span></li>
+                    </ul>
+                </section>
+                <section class="sidebar-section">
+                    <h2>Eventos Próximos</h2>
+                    <div class="event-list">
+                        <div class="event">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">Mai</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Feira de Programação</h3>
+                                <p>14:00 - Auditório da Escola</p>
+                            </div>
+                        </div>
+                        <div class="event">
+                            <div class="event-date">
+                                <span class="day">22</span>
+                                <span class="month">Mai</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Oficina de Redação</h3>
+                                <p>10:00 - Sala 5</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Modal Criar Grupo -->
+    <div id="modalCriarGrupo" class="modal-overlay grupos-modal-overlay" aria-hidden="true">
+        <div class="modal grupos-modal">
+            <div class="grupos-modal-header">
+                <h3><i class="uil uil-plus-circle"></i> Criar Novo Grupo</h3>
+                <button type="button" class="fechar-modal" id="fecharModalGrupo" aria-label="Fechar">&times;</button>
+            </div>
+            <div class="grupos-modal-body">
+                <label for="nomeGrupo">Nome do Grupo</label>
+                <input type="text" id="nomeGrupo" maxlength="50" placeholder="Ex: Grupo de Estudos - Física">
+                <label for="descGrupo">Descrição</label>
+                <textarea id="descGrupo" rows="3" maxlength="200" placeholder="Descreva o objetivo do grupo..."></textarea>
+                <button type="button" class="btn-criar-grupo-submit" id="btnCriarGrupo"><i class="uil uil-plus"></i> Criar Grupo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/social.js"></script>
+    <script src="../assets/js/grupos.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório - Campus Virtual</title>
+    <link rel="icon" href="../img/APHub_Logo.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="../assets/css/relatorio.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html"><img src="./img/APHub.svg" class="aphub-logo" alt="APHub"></a>
+                <button id="toggleSidebar" aria-label="Menu">☰</button>
+            </div>
+            <div class="user-info">
+                <img src="./img/user.avif" class="user-avatar" alt="Utilizador">
+                <div class="user-details">
+                    <h3 id="userName">Carregando...</h3>
+                    <p id="userRole">Carregando...</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class="uil uil-dashboard"></i> Visão Geral</a></li>
+                    <li><a href="turmas.html"><i class="uil uil-users-alt"></i> Turmas</a></li>
+                    <li><a href="frequencia.html"><i class="uil uil-user-check"></i> Frequência</a></li>
+                    <li><a href="social.html" id="logoutBtn"><i class="uil uil-signout"></i> Sair</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content relatorio-main">
+            <header class="dashboard-header">
+                <h1 id="relatorioTitulo">Relatório da Turma</h1>
+                <div class="header-actions">
+                    <button type="button" id="imprimirRelatorio" class="btn-imprimir">
+                        <i class="uil uil-print"></i>
+                        <span>Imprimir</span>
+                    </button>
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                    <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                        <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                        <span class="notification-count">3</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Informações da Turma -->
+            <section class="turma-info-section">
+                <div class="turma-header">
+                    <h2 id="turmaTitulo">—</h2>
+                    <div class="turma-detalhes">
+                        <span><i class="uil uil-users-alt"></i> <span id="totalAlunos">0</span> Alunos</span>
+                        <span><i class="uil uil-calendar-alt"></i> <span id="periodoRelatorio">—</span></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resumo do Relatório -->
+            <section class="relatorio-resumo">
+                <h2 class="relatorio-secao-titulo">Resumo</h2>
+                <div class="resumo-grid">
+                    <div class="resumo-card">
+                        <i class="uil uil-chart-line"></i>
+                        <div>
+                            <h3>Média da Turma</h3>
+                            <span class="valor" id="mediaTurma">—</span>
+                        </div>
+                    </div>
+                    <div class="resumo-card">
+                        <i class="uil uil-check-circle"></i>
+                        <div>
+                            <h3>Aprovados</h3>
+                            <span class="valor" id="aprovados">—</span>
+                        </div>
+                    </div>
+                    <div class="resumo-card">
+                        <i class="uil uil-user-check"></i>
+                        <div>
+                            <h3>% Frequência</h3>
+                            <span class="valor" id="percentualFrequencia">—</span>
+                        </div>
+                    </div>
+                    <div class="resumo-card">
+                        <i class="uil uil-award"></i>
+                        <div>
+                            <h3>Maior Média</h3>
+                            <span class="valor" id="maiorMedia">—</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tabela de Resultados -->
+            <section class="relatorio-tabela-section">
+                <h2 class="relatorio-secao-titulo">Resultados por Aluno</h2>
+                <div class="relatorio-table-wrapper">
+                    <table class="relatorio-table">
+                        <thead>
+                            <tr>
+                                <th>Nº</th>
+                                <th>Nome</th>
+                                <th>PP</th>
+                                <th>PT</th>
+                                <th>Média</th>
+                                <th>% Frequência</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="relatorioTbody">
+                            <!-- Preenchido por JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/relatorio.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

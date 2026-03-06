@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagens - Campus Virtual</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/social.css">
+    <link rel="stylesheet" href="../assets/css/mensagens.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="social-container">
+        <header class="social-header">
+            <div class="header-left">
+                <a href="social.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+            </div>
+            <div class="header-center">
+                <input type="text" placeholder="Pesquisar conversas..." class="search-input" id="pesquisaConversas" aria-label="Pesquisar conversas">
+            </div>
+            <div class="header-right">
+                <div class="theme-toggle">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                </div>
+                <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                    <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-menu">
+                    <img src="./img/user.avif" class="user-avatar" alt="Utilizador">
+                    <div class="user-dropdown">
+                        <span id="userName">Carregando...</span>
+                        <button id="logoutBtn">Sair</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="mensagens-main">
+            <!-- Navegação -->
+            <aside class="left-sidebar">
+                <nav>
+                    <ul>
+                        <li><a href="social.html"><i class="uil uil-home"></i> Feed</a></li>
+                        <li><a href="perfil.html"><i class="uil uil-user"></i> Meu Perfil</a></li>
+                        <li><a href="mensagens.html" class="active"><i class="uil uil-message"></i> Mensagens</a></li>
+                        <li><a href="grupos.html"><i class="uil uil-users-alt"></i> Grupos</a></li>
+                        <li><a href="configuracoes.html"><i class="uil uil-setting"></i> Configurações</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Área do chat (centro) -->
+            <section class="chat-area">
+                <header class="chat-header">
+                    <div class="chat-header-info">
+                        <img src="./img/prof-gauss.jpg" class="chat-header-avatar" alt="">
+                        <div>
+                            <h3>Prof. Gauss de Souza</h3>
+                            <span class="chat-header-status"><span class="status-dot online"></span> Online</span>
+                        </div>
+                    </div>
+                    <div class="chat-header-actions">
+                        <button type="button" class="btn-icon" title="Pesquisar nesta conversa" aria-label="Pesquisar"><i class="uil uil-search"></i></button>
+                        <button type="button" class="btn-icon" title="Chamada de voz" aria-label="Chamada de voz"><i class="uil uil-phone"></i></button>
+                        <button type="button" class="btn-icon" title="Vídeo chamada" aria-label="Vídeo"><i class="uil uil-video"></i></button>
+                        <button type="button" class="btn-icon" title="Mais opções" aria-label="Opções"><i class="uil uil-ellipsis-h"></i></button>
+                    </div>
+                </header>
+
+                <div class="chat-mensagens" id="chatMensagens">
+                    <div class="chat-data-separator"><span>Hoje</span></div>
+
+                    <div class="mensagem-wrap recebida">
+                        <img src="./img/prof-gauss.jpg" class="mensagem-avatar" alt="">
+                        <div class="mensagem recebida">
+                            <p>Olá! Como posso ajudar?</p>
+                            <div class="mensagem-meta">
+                                <span class="hora">10:00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mensagem-wrap enviada">
+                        <div class="mensagem enviada">
+                            <p>Oi! Gostaria de saber sobre o evento de programação.</p>
+                            <div class="mensagem-meta">
+                                <span class="hora">10:01</span>
+                                <i class="uil uil-check-double mensagem-lida" title="Lida"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mensagem-wrap recebida">
+                        <img src="./img/prof-gauss.jpg" class="mensagem-avatar" alt="">
+                        <div class="mensagem recebida">
+                            <p>Claro! O evento será na próxima sexta, às 14h no auditório. Quer que te envie o programa?</p>
+                            <div class="mensagem-meta">
+                                <span class="hora">10:02</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mensagem-wrap enviada">
+                        <div class="mensagem enviada">
+                            <p>Sim, por favor. Obrigado!</p>
+                            <div class="mensagem-meta">
+                                <span class="hora">10:03</span>
+                                <i class="uil uil-check-double mensagem-lida" title="Lida"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-typing" id="chatTyping" style="display: none;">
+                    <span class="typing-dots"><span></span><span></span><span></span></span>
+                    <span class="typing-text">a escrever...</span>
+                </div>
+
+                <div class="chat-input-area">
+                    <label for="chatAnexar" class="btn-icon btn-attach" title="Anexar ficheiro" aria-label="Anexar">
+                        <i class="uil uil-paperclip"></i>
+                        <input type="file" id="chatAnexar" class="chat-input-file" accept="image/*,.pdf,.doc,.docx" multiple>
+                    </label>
+                    <div class="chat-input-wrap">
+                        <textarea id="chatInput" placeholder="Escreva uma mensagem..." rows="1"></textarea>
+                    </div>
+                    <button type="button" class="btn-enviar" id="btnEnviar" aria-label="Enviar">
+                        <i class="uil uil-message"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Lista de conversas (direita) -->
+            <aside class="conversas-sidebar">
+                <div class="conversas-sidebar-header">
+                    <h2>Mensagens</h2>
+                    <button type="button" class="btn-icon" title="Nova conversa" aria-label="Nova conversa">
+                        <i class="uil uil-plus"></i>
+                    </button>
+                </div>
+                <div class="conversas-search-wrap">
+                    <i class="uil uil-search"></i>
+                    <input type="text" placeholder="Pesquisar..." class="conversas-search" id="searchConversas">
+                </div>
+                <ul class="conversas-lista">
+                    <li class="conversa ativa" data-chat="gauss">
+                        <div class="conversa-avatar-wrap">
+                            <img src="./img/prof-gauss.jpg" class="user-avatar" alt="">
+                            <span class="status-dot online"></span>
+                        </div>
+                        <div class="conversa-body">
+                            <div class="conversa-top">
+                                <span class="conversa-nome">Prof. Gauss de Souza</span>
+                                <span class="conversa-hora">10:01</span>
+                            </div>
+                            <p class="conversa-preview">Gostaria de saber sobre o evento.</p>
+                            <span class="conversa-badge" style="display: none;">2</span>
+                        </div>
+                    </li>
+                    <li class="conversa" data-chat="maria">
+                        <div class="conversa-avatar-wrap">
+                            <img src="./img/user.avif" class="user-avatar" alt="">
+                            <span class="status-dot"></span>
+                        </div>
+                        <div class="conversa-body">
+                            <div class="conversa-top">
+                                <span class="conversa-nome">Maria Silva</span>
+                                <span class="conversa-hora">Ontem</span>
+                            </div>
+                            <p class="conversa-preview">Obrigada pela ajuda!</p>
+                            <span class="conversa-badge">1</span>
+                        </div>
+                    </li>
+                    <li class="conversa" data-chat="joao">
+                        <div class="conversa-avatar-wrap">
+                            <img src="./img/user.avif" class="user-avatar" alt="">
+                            <span class="status-dot online"></span>
+                        </div>
+                        <div class="conversa-body">
+                            <div class="conversa-top">
+                                <span class="conversa-nome">João Pedro</span>
+                                <span class="conversa-hora">Seg</span>
+                            </div>
+                            <p class="conversa-preview">Enviei o trabalho no grupo.</p>
+                            <span class="conversa-badge" style="display: none;"></span>
+                        </div>
+                    </li>
+                </ul>
+            </aside>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/social.js"></script>
+    <script src="../assets/js/mensagens.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+/* ============================================
+   Turmas - Cards e Layout
+   ============================================ */
+
+.turmas-sections {
+    padding: 24px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.turmas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 24px;
+}
+
+/* Cards de Turma */
+.turma-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 24px 24px 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    transition: all var(--transition-smooth);
+    animation: fadeInUp 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.turma-card:nth-child(1) { animation-delay: 0.05s; }
+.turma-card:nth-child(2) { animation-delay: 0.1s; }
+.turma-card:nth-child(3) { animation-delay: 0.15s; }
+.turma-card:nth-child(4) { animation-delay: 0.2s; }
+.turma-card:nth-child(5) { animation-delay: 0.25s; }
+
+.turma-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-alpha);
+}
+
+.turma-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.turma-header h3 {
+    color: var(--text);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Badges de Curso */
+.curso-badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+    transition: transform var(--transition);
+}
+
+.curso-badge:hover {
+    transform: scale(1.02);
+}
+
+.curso-badge.informatica {
+    background: linear-gradient(135deg, #0d9488, #0f766e);
+}
+
+.curso-badge.contabilidade {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.curso-badge.construcao {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* Informações da Turma */
+.turma-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-item i {
+    color: var(--primary);
+    font-size: 1.25rem;
+}
+
+/* Estatísticas */
+.turma-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+    padding: 20px;
+    background: var(--bg);
+    border-radius: var(--radius);
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat h4 {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* Ações */
+.turma-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.turma-actions .action-btn:nth-child(3) {
+    grid-column: 1 / -1;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    border: none;
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: var(--text-inverse);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.action-btn i {
+    font-size: 1.1rem;
+}
+
+/* ============================================
+   Responsividade
+   ============================================ */
+
+@media (max-width: 768px) {
+    .turmas-sections {
+        padding: 16px;
+    }
+
+    .turmas-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .turma-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .action-btn {
+        padding: 14px;
+    }
+
+    .turma-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .turmas-sections {
+        padding: 12px;
+    }
+
+    .turma-card {
+        padding: 20px;
+    }
+
+    .turma-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 360px) {
+    .turma-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .curso-badge {
+        font-size: 0.75rem;
+        padding: 4px 10px;
+    }
+}

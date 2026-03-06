@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avisos - Campus Virtual</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html"><img src="./img/APHub.svg" class="aphub-logo"></a>
+                <button id="toggleSidebar">☰</button>
+            </div>
+            <div class="user-info">
+                <img src="./img/user.avif" class="user-avatar">
+                <div class="user-details">
+                    <h3 id="userName">Carregando...</h3>
+                    <p id="userRole">Carregando...</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class="uil uil-dashboard"></i> Visão Geral</a></li>
+                    <li class="student-only"><a href="aproveitamento.html"><i class="uil uil-chart"></i> Aproveitamento</a></li>
+                    <li class="student-only"><a href="horarios.html"><i class="uil uil-schedule"></i> Horários</a></li>
+                    <li class="teacher-only"><a href="turmas.html"><i class="uil uil-users-alt"></i> Turmas</a></li>
+                    <li class="teacher-only"><a href="frequencia.html"><i class="uil uil-user-check"></i> Frequência</a></li>
+                    <li class="admin-only"><a href="#"><i class="uil uil-users-alt"></i> Usuários</a></li>
+                    <li class="admin-only"><a href="#"><i class="uil uil-file-alt"></i> Relatórios</a></li>
+                    <li><a href="social.html" id="logoutBtn"><i class="uil uil-signout"></i> Sair</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Avisos</h1>
+                <div class="header-actions">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                    <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                        <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                        <span class="notification-count">3</span>
+                    </div>
+                </div>
+            </header>
+
+            <section>
+                <h2 style="margin-bottom: 20px;">Avisos Recentes</h2>
+                <div class="cards-grid">
+                    <div class="card-vg">
+                        <div class="card-icon">
+                            <i class="uil uil-bell"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Reunião de Pais</h3>
+                            <p>Dia 18 Junho, 08:00 - Auditório</p>
+                            <small>Publicado por Secretaria</small>
+                        </div>
+                    </div>
+                    <div class="card-vg">
+                        <div class="card-icon">
+                            <i class="uil uil-bell"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Entrega de Boletins</h3>
+                            <p>Dia 22 de Junho, 09:00 - Sala dos Professores</p>
+                            <small>Publicado por Coordenação</small>
+                        </div>
+                    </div>
+                    <div class="card-vg">
+                        <div class="card-icon">
+                            <i class="uil uil-bell"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Campanha de Doação</h3>
+                            <p>Até 30 Junho - Área Pedagógica</p>
+                            <small>Publicado por Direção</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+</body>
+</html> 

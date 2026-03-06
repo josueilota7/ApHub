@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Escolar</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+                <button id="toggleSidebar">☰</button>
+            </div>
+            <div class="user-info">
+                <img src="../pages/img/user.avif" class="user-avatar">
+                <div class="user-details">
+                    <h3 id="userName">Carregando...</h3>
+                    <p id="userRole">Carregando...</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="./dashboard.html" class="active"><i class="uil uil-dashboard"></i> Visão Geral</a></li>
+                    <li><a class="student-only" href="./aproveitamento.html"><i class="uil uil-chart"></i> Aproveitamento</a></li>
+                    <li class="student-only"><a href="./horarios.html"><i class="uil uil-schedule"></i> Horários</a></li>
+                    <li class="teacher-only"><a href="./turmas.html"><i class="uil uil-users-alt"></i> Turmas</a></li>
+                    <li class="teacher-only"><a href="./frequencia.html"><i class="uil uil-user-check"></i> Frequência</a></li>
+                    <li class="admin-only"><a href="#"><i class="uil uil-users-alt"></i> Usuários</a></li>
+                    <li class="admin-only"><a href="#"><i class="uil uil-file-alt"></i> Relatórios</a></li>
+                    <li><a href="social.html" id="logoutBtn"><i class="uil uil-signout"></i> Sair</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Dashboard</h1>
+                <div class="header-actions">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                    <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                        <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                        <span class="notification-count">3</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Seções do Dashboard -->
+            <div class="dashboard-sections">
+                <!-- Visão Geral -->
+                <section id="overview" class="dashboard-section active">
+                    <h2>Visão Geral</h2>
+                    <div class="cards-grid">
+                        <a href="avisos.html" style="text-decoration: none; color: inherit;">
+                        <div class="card-vg">
+                            <h3>Avisos</h3>
+                            <p>3 novos avisos</p>
+                        </div>
+                        </a>
+                        <a href="eventos.html" style="text-decoration: none; color: inherit;">
+                        <div class="card-vg">
+                            <h3>Eventos</h3>
+                            <p>Próximo evento em 2 dias</p>
+                        </div>
+                        </a>
+                        <div class="card-vg">
+                            <h3>Tarefas</h3>
+                            <p>5 tarefas pendentes</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seções específicas para Estudantes -->
+                <div class="studant-section">
+
+                </div>
+
+                <!-- Seções específicas para Professores -->
+                <section id="classes" class="dashboard-section teacher-only">
+                    <h2>Minhas Turmas</h2>
+                    <div class="cards-grid">
+                        <div class="card-body">
+                            <div class="card-icon">
+                                <i class="uil uil-users-alt"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Total de Alunos</h3>
+                                <p>95 Alunos</p>
+                                <small>Em 3 turmas</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-icon">
+                                <i class="uil uil-graduation-cap"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Média Geral</h3>
+                                <p>15.2</p>
+                                <small>Todas as turmas</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-icon">
+                                <i class="uil uil-user-check"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Frequência</h3>
+                                <p>90%</p>
+                                <small>Presença média</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="turmas-resumo">
+                        <div class="turma-card">
+                            <div class="turma-header">
+                                <h3>10ª Classe</h3>
+                                <span class="curso-badge informatica">Informática</span>
+                            </div>
+                            <div class="turma-stats">
+                                <div class="stat">
+                                    <i class="uil uil-users-alt"></i>
+                                    <span>35 Alunos</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="uil uil-graduation-cap"></i>
+                                    <span>Média: 15.5</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="uil uil-clock"></i>
+                                    <span>Segunda e Quarta</span>
+                                </div>
+                            </div>
+                            <a href="turmas.html" class="ver-mais">Ver Detalhes <i class="uil uil-arrow-right"></i></a>
+                        </div>
+
+                        <div class="turma-card">
+                            <div class="turma-header">
+                                <h3>11ª Classe</h3>
+                                <span class="curso-badge informatica">Informática</span>
+                            </div>
+                            <div class="turma-stats">
+                                <div class="stat">
+                                    <i class="uil uil-users-alt"></i>
+                                    <span>32 Alunos</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="uil uil-graduation-cap"></i>
+                                    <span>Média: 14.8</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="uil uil-clock"></i>
+                                    <span>Terça e Quinta</span>
+                                </div>
+                            </div>
+                            <a href="turmas.html" class="ver-mais">Ver Detalhes <i class="uil uil-arrow-right"></i></a>
+                        </div>
+
+                        <div class="turma-card">
+                            <div class="turma-header">
+                                <h3>12ª Classe</h3>
+                                <span class="curso-badge informatica">Informática</span>
+                            </div>
+                            <div class="turma-stats">
+                                <div class="stat">
+                                    <i class="uil uil-users-alt"></i>
+                                    <span>28 Alunos</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="uil uil-graduation-cap"></i>
+                                    <span>Média: 15.2</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="uil uil-clock"></i>
+                                    <span>Quarta e Sexta</span>
+                                </div>
+                            </div>
+                            <a href="turmas.html" class="ver-mais">Ver Detalhes <i class="uil uil-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seções específicas para Administradores -->
+                <section id="users" class="dashboard-section admin-only">
+                    <h2>Gestão de Usuários</h2>
+                    <div class="users-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Nome</th>
+                                    <th>Tipo</th>
+                                    <th>Status</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Milton Moniz</td>
+                                    <td>Estudante</td>
+                                    <td>Ativo</td>
+                                    <td>
+                                        <button>Editar</button>
+                                        <button>Desativar</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/notas.js"></script>
+    <script>
+        // Inicializar módulo de notas se o usuário for estudante
+        if (document.body.getAttribute('data-role') === 'student') {
+            Notas.init();
+        }
+    </script>
+</body>
+</html> 

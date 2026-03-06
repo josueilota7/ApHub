@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APHub - Campus Escolar Virtual</title>
+    <link rel="icon" href="./img/APHub_Logo.svg">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="index.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+            <div class="theme-toggle">
+                <button id="themeToggle">
+                    <i class="uil uil-sun"></i>
+                    <span>Tema Claro</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="login-options">
+                <div class="login-card dashboard-login">
+                    <h2>Dashboard Escolar</h2>
+                    <form id="dashboardLoginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="dashboardEmail">Email</label>
+                            <input type="email" id="dashboardEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dashboardPassword">Senha</label>
+                            <input type="password" id="dashboardPassword" required>
+                        </div>
+                        <button type="submit" class="main-login">Entrar no Dashboard</button>
+                    </form>
+                    <div class="create-account">
+                        <p>Não tem uma conta? <a href="pages/cadastro.html">Criar Conta</a></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; APHub, Campus Escolar Virtual. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/auth.js"></script>
+</body>
+
+</html>

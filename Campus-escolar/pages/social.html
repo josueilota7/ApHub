@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aphub - Campus Virtual</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/social.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="social-container">
+        <!-- Header -->
+        <header class="social-header">
+            <div class="header-left">
+                <button type="button" class="btn-menu-mobile" id="btnMenuMobile" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="uil uil-bars"></i>
+                </button>
+                <a href="social.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+            </div>
+            <div class="header-center">
+                <input type="text" placeholder="Pesquisar..." class="search-input">
+            </div>
+            <div class="header-right">
+                <div class="theme-toggle">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                </div>
+                <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                    <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-menu">
+                    <img src="./img/user.avif" class="user-avatar">
+                    <div class="user-dropdown">
+                        <span id="userName">Carregando...</span>
+                        <button id="logoutBtn">Sair</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Conteúdo Principal -->
+        <main class="social-main">
+            <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+            <aside class="left-sidebar" id="navSidebar">
+                <button type="button" class="btn-fechar-nav" id="btnFecharNav" aria-label="Fechar menu"><i class="uil uil-times"></i></button>
+                <nav>
+                    <ul>
+                        <li><a href="social.html" class="active"><i class="uil uil-home"></i> Feed</a></li>
+                        <li><a href="./perfil.html"><i class="uil uil-user"></i> Meu Perfil</a></li>
+                        <li><a href="mensagens.html"><i class="uil uil-message"></i> Mensagens</a></li>
+                        <li><a href="grupos.html"><i class="uil uil-users-alt"></i> Grupos</a></li>
+                        <li><a href="configuracoes.html"><i class="uil uil-setting"></i> Configurações</a></li>
+                        <li><a href="dashboard.html"><i class="uil uil-setting"></i> Dashboard</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Feed Central -->
+            <section class="feed">
+                <!-- Criar Post -->
+                <div class="create-post">
+                    <img src="./img/user.avif" alt="Sua foto" class="user-avatar">
+                    <div class="post-input">
+                        <textarea placeholder="O que você está pensando?"></textarea>
+                        <div class="post-actions">
+                            <button class="post-btn">Publicar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feed de Posts -->
+                <div class="posts">
+                    <!-- Post de Exemplo -->
+                    <article class="post">
+                        <div class="post-header">
+                            <img src="./img/josue.jpg" alt="Foto do autor" class="user-avatar">
+                            <div class="post-info">
+                                <h3>Josué Ilota</h3>
+                                <span class="post-time">2 horas atrás</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>Este é um exemplo de post na rede social do campus social.</p>
+                        </div>
+                        <div class="post-actions">
+                            <button class="like-btn"><i class="uil uil-heart"></i></button>
+                            <button class="comment-btn uil uil-comment-dots"></button>
+                            <button class="share-btn uil uil-share-alt"></button>
+                        </div>
+                        <div class="comments">
+                            
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Sidebar Direita -->
+            <aside class="right-sidebar">
+                <!-- Grupos Populares -->
+                <section class="sidebar-section">
+                    <h2>Grupos Populares</h2>
+                    <ul class="group-list">
+                        <li>
+                            <i class="uil uil-users-alt"></i>
+                            <span>Grupo de Estudos - <small>Matemática</small></span>
+                        </li>
+                        <li>
+                            <i class="uil uil-arrow"></i>
+                            <span>Clube de Programação</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Eventos Próximos -->
+                <section class="sidebar-section">
+                    <h2>Eventos Próximos</h2>
+                    <div class="event-list">
+                        <div class="event">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">Mai</span>
+                            </div>
+                            <div class="event-info">
+                                <h3>Feira de Programação</h3>
+                                <p>14:00 - Auditório da Escola</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/social.js"></script>
+</body>
+</html> 

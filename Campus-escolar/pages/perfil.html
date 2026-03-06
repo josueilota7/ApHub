@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil - Campus Virtual</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/social.css">
+    <link rel="stylesheet" href="../assets/css/perfil.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="social-container">
+        <!-- Header -->
+        <header class="social-header">
+            <div class="header-left">
+                <a href="social.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+            </div>
+            <div class="header-center">
+                <input type="text" placeholder="Pesquisar..." class="search-input">
+            </div>
+            <div class="header-right">
+                <div class="theme-toggle">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                </div>
+                <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                    <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-menu">
+                    <img src="./img/user.avif" class="user-avatar">
+                    <div class="user-dropdown">
+                        <span id="userName">Carregando...</span>
+                        <button id="logoutBtn">Sair</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Conteúdo Principal -->
+        <main class="social-main">
+            <!-- Sidebar Esquerda -->
+            <aside class="left-sidebar">
+                <nav>
+                    <ul>
+                        <li><a href="social.html"><i class="uil uil-home"></i> Feed</a></li>
+                        <li><a href="perfil.html" class="active"><i class="uil uil-user"></i> Meu Perfil</a></li>
+                        <li><a href="mensagens.html"><i class="uil uil-message"></i> Mensagens</a></li>
+                        <li><a href="grupos.html"><i class="uil uil-users-alt"></i> Grupos</a></li>
+                        <li class="teacher-only admin-only"><a href="#"><i class="uil uil-bell"></i> Anúncios</a></li>
+                        <li class="admin-only"><a href="#"><i class="uil uil-shield-check"></i> Moderação</a></li>
+                        <li><a href="configuracoes.html"><i class="uil uil-setting"></i> Configurações</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Conteúdo do Perfil -->
+            <section class="profile-content">
+                <!-- Cabeçalho do Perfil -->
+                <div class="profile-header">
+                    <div class="profile-cover"></div>
+                    <div class="profile-info">
+                        <img src="./img/user.avif" class="profile-avatar">
+                        <div class="profile-details">
+                            <h2 id="profileName">Carregando...</h2>
+                            <p id="profileRole">Carregando...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seções do Perfil -->
+                <div class="profile-sections">
+                    <!-- Informações Básicas -->
+                    <div class="profile-section">
+                        <h3>Informações Básicas</h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Email:</span>
+                                <span id="profileEmail">Carregando...</span>
+                            </div>
+                            <div class="info-item student-only">
+                                <span class="info-label">Classe:</span>
+                                <span id="profileClass">Carregando...</span>
+                            </div>
+                            <div class="info-item student-only">
+                                <span class="info-label">Curso:</span>
+                                <span id="profileCourse">Carregando...</span>
+                            </div>
+                            <div class="info-item teacher-only">
+                                <span class="info-label">Disciplina:</span>
+                                <span id="profileSubject">Carregando...</span>
+                            </div>
+                            <div class="info-item admin-only">
+                                <span class="info-label">Departamento:</span>
+                                <span id="profileDepartment">Carregando...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Seção Específica para Estudantes -->
+                    <div class="profile-section student-only">
+                        <h3>Desempenho Acadêmico</h3>
+                        <div class="academic-stats">
+                            <div class="stat-card">
+                                <h4>Média Geral</h4>
+                                <span class="stat-value" id="avgGrade">16.33</span>
+                            </div>
+                            <div class="stat-card">
+                                <h4>Disciplinas</h4>
+                                <span class="stat-value">3/3</span>
+                                <span class="stat-label">Aprovadas</span>
+                            </div>
+                            <div class="stat-card">
+                                <h4>Frequência</h4>
+                                <span class="stat-value">98%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Seção Específica para Professores -->
+                    <div class="profile-section teacher-only">
+                        <h3>Minhas Turmas</h3>
+                        <div class="classes-grid">
+                            <div class="class-card">
+                                <h4>10ª</h4>
+                                <p>30 alunos</p>
+                                <div class="class-stats">
+                                    <span>Média: 16.5</span>
+                                    <span>Aprovados: 28/30</span>
+                                </div>
+                            </div>
+                            <div class="class-card">
+                                <h4>11ª</h4>
+                                <p>28 alunos</p>
+                                <div class="class-stats">
+                                    <span>Média: 15.8</span>
+                                    <span>Aprovados: 25/28</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Seção Específica para Administradores -->
+                    <div class="profile-section admin-only">
+                        <h3>Gestão do Sistema</h3>
+                        <div class="admin-stats">
+                            <div class="stat-card">
+                                <h4>Total de Usuários</h4>
+                                <span class="stat-value">500</span>
+                            </div>
+                            <div class="stat-card">
+                                <h4>Turmas Ativas</h4>
+                                <span class="stat-value">15</span>
+                            </div>
+                            <div class="stat-card">
+                                <h4>Professores</h4>
+                                <span class="stat-value">45</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Configurações do Perfil -->
+                    <div class="profile-section">
+                        <h3>Configurações</h3>
+                        <div class="settings-grid">
+                            <button class="settings-btn">
+                                <i class="uil uil-edit"></i>
+                                Editar Perfil
+                            </button>
+                            <button class="settings-btn">
+                                <i class="uil uil-lock"></i>
+                                Alterar Senha
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sidebar Direita -->
+            <aside class="right-sidebar">
+                <!-- Atividade Recente -->
+                <section class="sidebar-section">
+                    <h2>Atividade Recente</h2>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <i class="uil uil-comment-alt"></i>
+                            <p>Você comentou em uma publicação</p>
+                            <small id="time-post">Há 2 horas</small>
+                        </div>
+                        <div class="activity-item">
+                            <i class="uil uil-heart"></i>
+                            <p>Você curtiu uma publicação</p>
+                            <small id="time-post">Há 3 horas</small>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/perfil.js"></script>    
+</body>
+</html> 

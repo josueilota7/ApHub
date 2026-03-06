@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horários - Campus Virtual</title>
+    <link rel="shortcut icon" href="../img/APHub_Logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="../assets/css/horarios.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html"><img src="./img/APHub_Logo.svg" class="aphub-logo"></a>
+                <button id="toggleSidebar">☰</button>
+            </div>
+            <div class="user-info">
+                <img src="./img/user.avif" class="user-avatar">
+                <div class="user-details">
+                    <h3 id="userName">Carregando...</h3>
+                    <p id="userRole">Carregando...</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class="uil uil-dashboard"></i> Visão Geral</a></li>
+                    <li class="student-only"><a href="aproveitamento.html"><i class="uil uil-chart"></i> Aproveitamento</a></li>
+                    <li class="student-only"><a href="horarios.html" class="active"><i class="uil uil-schedule"></i> Horários</a></li>
+                    <li class="teacher-only"><a href="#"><i class="uil uil-users-alt"></i> Turmas</a></li>
+                    <li class="teacher-only"><a href="#"><i class="uil uil-user-check"></i> Frequência</a></li>
+                    <li class="admin-only"><a href="#"><i class="uil uil-user"></i> Usuários</a></li>
+                    <li class="admin-only"><a href="#"><i class="uil uil-file-alt"></i> Relatórios</a></li>
+                    <li><a href="social.html" id="logoutBtn"><i class="uil uil-signout"></i> Sair</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Horários</h1>
+                <div class="header-actions">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                    <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                        <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                        <span class="notification-count">3</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Seções do Horário -->
+            <div class="schedule-sections">
+                <!-- Horário Semanal -->
+                <section class="schedule-section">
+                    <h2>Horário Semanal</h2>
+                    <div class="schedule-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Hora</th>
+                                    <th>Segunda</th>
+                                    <th>Terça</th>
+                                    <th>Quarta</th>
+                                    <th>Quinta</th>
+                                    <th>Sexta</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="time">07:30 - 09:00</td>
+                                    <td class="subject tlp">TLP</td>
+                                    <td class="subject trei">TREI</td>
+                                    <td class="subject seac">SEAC</td>
+                                    <td class="subject tlp">TLP</td>
+                                    <td class="subject trei">TREI</td>
+                                </tr>
+                                <tr>
+                                    <td class="time">09:15 - 10:45</td>
+                                    <td class="subject seac">SEAC</td>
+                                    <td class="subject tlp">TLP</td>
+                                    <td class="subject trei">TREI</td>
+                                    <td class="subject seac">SEAC</td>
+                                    <td class="subject tlp">TLP</td>
+                                </tr>
+                                <tr>
+                                    <td class="time">11:00 - 12:30</td>
+                                    <td class="subject trei">TREI</td>
+                                    <td class="subject seac">SEAC</td>
+                                    <td class="subject tlp">TLP</td>
+                                    <td class="subject trei">TREI</td>
+                                    <td class="subject seac">SEAC</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Próximas Aulas -->
+                <section class="next-classes">
+                    <h2>Próximas Aulas</h2>
+                    <div class="next-classes-list">
+                        <div class="next-class-card">
+                            <div class="class-time">
+                                <i class="uil uil-clock"></i>
+                                <span>07:30 - 09:00</span>
+                            </div>
+                            <div class="class-info">
+                                <h3>TLP</h3>
+                                <p>Prof. António Capingala</p>
+                                <p>Sala: Laboratório 2</p>
+                            </div>
+                        </div>
+                        <div class="next-class-card">
+                            <div class="class-time">
+                                <i class="uil uil-clock"></i>
+                                <span>09:15 - 10:45</span>
+                            </div>
+                            <div class="class-info">
+                                <h3>TREI</h3>
+                                <p>Prof. Gauss de Sousa</p>
+                                <p>Sala: 16</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Lembretes -->
+                <section class="reminders">
+                    <h2>Lembretes</h2>
+                    <div class="reminders-list">
+                        <div class="reminder-card">
+                            <i class="uil uil-exclamation-triangle"></i>
+                            <div class="reminder-info">
+                                <h3>Avaliação TLP</h3>
+                                <p>Próxima Segunda-feira</p>
+                            </div>
+                        </div>
+                        <div class="reminder-card">
+                            <i class="uil uil-book-alt"></i>
+                            <div class="reminder-info">
+                                <h3>Entrega do Trabalho de TREI</h3>
+                                <p>Quinta-feira</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/horarios.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html> 

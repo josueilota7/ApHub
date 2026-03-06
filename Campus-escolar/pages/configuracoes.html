@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - Campus Virtual</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/social.css">
+    <link rel="stylesheet" href="../assets/css/configuracoes.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="social-container">
+        <header class="social-header">
+            <div class="header-left">
+                <a href="social.html"><img src="img/APHub_Logo.svg" class="aphub-logo"></a>
+            </div>
+            <div class="header-center">
+                <input type="text" placeholder="Pesquisar..." class="search-input" aria-label="Pesquisar">
+            </div>
+            <div class="header-right">
+                <div class="theme-toggle">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                </div>
+                <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                    <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-menu">
+                    <img src="./img/user.avif" class="user-avatar" alt="Utilizador">
+                    <div class="user-dropdown">
+                        <span id="userName">Carregando...</span>
+                        <button id="logoutBtn">Sair</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="config-main">
+            <aside class="left-sidebar">
+                <nav>
+                    <ul>
+                        <li><a href="social.html"><i class="uil uil-home"></i> Feed</a></li>
+                        <li><a href="perfil.html"><i class="uil uil-user"></i> Meu Perfil</a></li>
+                        <li><a href="mensagens.html"><i class="uil uil-message"></i> Mensagens</a></li>
+                        <li><a href="grupos.html"><i class="uil uil-users-alt"></i> Grupos</a></li>
+                        <li><a href="configuracoes.html" class="active"><i class="uil uil-setting"></i> Configurações</a></li>
+                        <li><a href="dashboard.html"><i class="uil uil-dashboard"></i> Dashboard</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <section class="config-content">
+                <div class="config-header">
+                    <h1><i class="uil uil-setting"></i> Configurações</h1>
+                    <p class="config-subtitle">Gerir definições e privacidade da plataforma</p>
+                </div>
+
+                <!-- Definições gerais -->
+                <div class="config-section">
+                    <h2><i class="uil uil-sliders-alt"></i> Definições gerais</h2>
+                    <div class="config-card">
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Tema da aplicação</span>
+                                <span class="label-desc">Escolher entre tema claro ou escuro</span>
+                            </div>
+                            <div class="config-control">
+                                <select id="configTema" class="config-select" aria-label="Tema">
+                                    <option value="light">Claro</option>
+                                    <option value="dark">Escuro</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Notificações</span>
+                                <span class="label-desc">Receber avisos de mensagens, anúncios e eventos</span>
+                            </div>
+                            <div class="config-control">
+                                <label class="toggle">
+                                    <input type="checkbox" id="configNotificacoes" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Idioma</span>
+                                <span class="label-desc">Idioma da interface</span>
+                            </div>
+                            <div class="config-control">
+                                <select id="configIdioma" class="config-select" aria-label="Idioma">
+                                    <option value="pt">Português</option>
+                                    <option value="en">English</option>
+                                    <option value="es">Español</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Privacidade -->
+                <div class="config-section">
+                    <h2><i class="uil uil-shield-check"></i> Privacidade</h2>
+                    <div class="config-card">
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Perfil visível para</span>
+                                <span class="label-desc">Quem pode ver o seu perfil na rede social</span>
+                            </div>
+                            <div class="config-control">
+                                <select id="configPerfilVisivel" class="config-select" aria-label="Visibilidade do perfil">
+                                    <option value="todos">Todos os utilizadores</option>
+                                    <option value="turma">Apenas a minha turma</option>
+                                    <option value="ninguem">Apenas eu</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Quem pode enviar mensagens</span>
+                                <span class="label-desc">Restringir quem inicia conversas consigo</span>
+                            </div>
+                            <div class="config-control">
+                                <select id="configMensagens" class="config-select" aria-label="Quem pode enviar mensagens">
+                                    <option value="todos">Todos</option>
+                                    <option value="turma">Apenas a minha turma</option>
+                                    <option value="ninguem">Ninguém</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Mostrar email no perfil</span>
+                                <span class="label-desc">Outros utilizadores podem ver o seu email</span>
+                            </div>
+                            <div class="config-control">
+                                <label class="toggle">
+                                    <input type="checkbox" id="configMostrarEmail">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="config-row">
+                            <div class="config-label">
+                                <span class="label-title">Mostrar atividade (online)</span>
+                                <span class="label-desc">Indicar quando está ligado na plataforma</span>
+                            </div>
+                            <div class="config-control">
+                                <label class="toggle">
+                                    <input type="checkbox" id="configMostrarAtividade" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conta e segurança -->
+                <div class="config-section">
+                    <h2><i class="uil uil-lock"></i> Conta e segurança</h2>
+                    <div class="config-card">
+                        <div class="config-row config-row-action">
+                            <div class="config-label">
+                                <span class="label-title">Alterar palavra-passe</span>
+                                <span class="label-desc">Definir uma nova palavra-passe de acesso</span>
+                            </div>
+                            <div class="config-control">
+                                <button type="button" class="btn-config btn-secondary" id="btnAlterarPassword">Alterar</button>
+                            </div>
+                        </div>
+                        <div class="config-row config-row-action">
+                            <div class="config-label">
+                                <span class="label-title">Sessões ativas</span>
+                                <span class="label-desc">Terminar sessão em todos os outros dispositivos</span>
+                            </div>
+                            <div class="config-control">
+                                <button type="button" class="btn-config btn-outline" id="btnTerminarSessoes">Terminar outras sessões</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="config-footer">
+                    <button type="button" class="btn-config btn-primary" id="btnGuardarConfig">
+                        <i class="uil uil-check"></i> Guardar alterações
+                    </button>
+                    <span class="config-feedback" id="configFeedback" aria-live="polite"></span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal alterar palavra-passe -->
+    <div id="modalPassword" class="config-modal-overlay" aria-hidden="true">
+        <div class="config-modal">
+            <div class="config-modal-header">
+                <h3>Alterar palavra-passe</h3>
+                <button type="button" class="fechar-modal" id="fecharModalPassword" aria-label="Fechar">&times;</button>
+            </div>
+            <div class="config-modal-body">
+                <label for="passwordAtual">Palavra-passe atual</label>
+                <input type="password" id="passwordAtual" placeholder="Introduza a palavra-passe atual" autocomplete="current-password">
+                <label for="passwordNova">Nova palavra-passe</label>
+                <input type="password" id="passwordNova" placeholder="Nova palavra-passe" autocomplete="new-password">
+                <label for="passwordConfirmar">Confirmar nova palavra-passe</label>
+                <input type="password" id="passwordConfirmar" placeholder="Repita a nova palavra-passe" autocomplete="new-password">
+                <p class="config-modal-hint">Mínimo 6 caracteres.</p>
+                <button type="button" class="btn-config btn-primary btn-full" id="btnConfirmarPassword">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/social.js"></script>
+    <script src="../assets/js/configuracoes.js"></script>
+</body>
+</html>

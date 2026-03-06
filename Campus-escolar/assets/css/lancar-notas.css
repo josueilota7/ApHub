@@ -1,0 +1,533 @@
+/* Estilos para a seção de informações da turma */
+.turma-info-section {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.turma-header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.turma-header h2 {
+    color: var(--text);
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.turma-detalhes {
+    display: flex;
+    gap: 20px;
+    color: var(--text);
+    font-size: 0.9rem;
+}
+
+.turma-detalhes span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.turma-detalhes i {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+/* Estilos para a seção de notas */
+.notas-section {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    animation: fadeIn 0.5s ease-out 0.1s both;
+}
+
+.filtros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.filtros select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: var(--text-inverse);
+    font-size: 0.9rem;
+    min-width: 150px;
+}
+
+.save-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+.periodo-select {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.periodo-select:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+[data-theme="light"] .save-btn:hover {
+    color: var(--background-color);
+}
+
+/* Tabela de notas */
+.notas-table {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--background-color);
+    color: var(--text);
+    font-weight: 500;
+}
+
+tr:hover {
+    background-color: var(--hover-color);
+}
+
+.nota-input {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    text-align: center;
+}
+
+.nota-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-alpha);
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: var(--text);
+    cursor: pointer;
+    padding: 5px;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.action-btn:hover {
+    color: var(--primary-color);
+}
+
+/* Status badges */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.status-badge.approved {
+    background-color: rgba(46, 213, 115, 0.15);
+    color: var(--text-inverse);
+}
+
+.status-badge.pending {
+    background-color: #ffab00;
+    color: var(--text-inverse);
+}
+
+.status-badge.failed {
+    background-color: #ff4757;
+    color: var(--text-inverse);
+}
+
+/* Resumo das notas */
+.notas-resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.resumo-card {
+    background: var(--bg);
+    padding: 24px;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: all var(--transition-smooth);
+    border: 1px solid var(--border);
+    animation: scaleIn 0.4s ease-out both;
+}
+
+.resumo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.resumo-card h3 {
+    color: var(--text);
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.resumo-card .valor {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .turma-detalhes {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .filtros {
+        flex-direction: column;
+    }
+
+    .filtros select,
+    .save-btn {
+        width: 100%;
+    }
+
+    .notas-table {
+        margin: 0 -20px;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    .nota-input {
+        width: 60px;
+    }
+
+    .notas-resumo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .notas-resumo {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Botão de voltar */
+/* .back-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.back-button:hover {
+    color: var(--primary-color);
+}
+
+.back-button i {
+    font-size: 1.1rem;
+}*/
+
+/* Header */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-left h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--text);
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: var(--bg);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    box-shadow: var(--shadow-lg);
+    animation: scaleIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: 1px solid var(--border);
+}
+
+.modal-header {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-header h3 {
+    color: var(--text);
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.modal-body {
+    color: var(--text);
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+.fechar-modal:hover {
+    color: var(--primary-color);
+}
+
+/* Estilos para o Histórico de Notas */
+.notas-historico {
+    padding: 20px;
+    background-color: var(--card);
+    border-radius: 8px;
+}
+
+.nota-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nota-item:last-child {
+    border-bottom: none;
+}
+
+.nota-item.media {
+    margin-top: 15px;
+    padding-top: 20px;
+    border-top: 2px solid var(--border-color);
+}
+
+.nota-valor {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.nota-valor.approved {
+    color: #2ed573;
+    background-color: rgba(46, 213, 115, 0.1);
+}
+
+.nota-valor.failed {
+    color: #ff4757;
+    background-color: rgba(255, 71, 87, 0.1);
+}
+
+/* Estilos para Comentários */
+.comentarios-lista {
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.comentario-item {
+    background-color: var(--bg-elevated);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+    box-shadow: 0 2px 4px var(--shadow-color);
+}
+
+.comentario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.comentario-numero {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ff4757;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: rgba(255, 71, 87, 0.1);
+}
+
+.comentario-texto {
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.sem-comentarios {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 20px;
+}
+
+.novo-comentario {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: var(--bg-elevated);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.novo-comentario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: var(--bg);
+    color: var(--text-color);
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.novo-comentario textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.1);
+}
+
+.novo-comentario button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: var(--text-inverse);
+    border: none;
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 500;
+    transition: all var(--transition);
+}
+
+.novo-comentario button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.novo-comentario button i {
+    font-size: 1.2em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nota-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .comentario-item {
+        padding: 10px;
+    }
+
+    .novo-comentario {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nota-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+} 

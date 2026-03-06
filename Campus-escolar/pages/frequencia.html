@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequência - Campus Virtual</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <link rel="stylesheet" href="../assets/css/frequencia.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html"><img src="./img/APHub_Logo.svg" class="aphub-logo"></a>
+                <button id="toggleSidebar">☰</button>
+            </div>
+            <div class="user-info">
+                <img src="./img/user.avif" class="user-avatar">
+                <div class="user-details">
+                    <h3 id="userName">Carregando...</h3>
+                    <p id="userRole">Carregando...</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class="uil uil-dashboard"></i> Visão Geral</a></li>
+                    <li><a href="turmas.html"><i class="uil uil-users-alt"></i> Turmas</a></li>
+                    <li><a href="frequencia.html" class="active"><i class="uil uil-user-check"></i> Frequência</a></li>
+                    <li><a href="social.html" id="logoutBtn"><i class="uil uil-signout"></i> Sair</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Registro de Frequência</h1>
+                <div class="header-actions">
+                    <button id="themeToggle">
+                        <i class="uil uil-sun"></i>
+                        <span>Tema Claro</span>
+                    </button>
+                    <div class="notifications" role="button" tabindex="0" aria-label="Notificações">
+                        <span class="notification-icon"><i class="uil uil-bell"></i></span>
+                        <span class="notification-count">3</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Informações da Turma -->
+            <section class="turma-info-section">
+                <div class="turma-header">
+                    <h2 id="turmaTitulo">10ª Classe - Informática</h2>
+                    <div class="turma-detalhes">
+                        <span><i class="uil uil-users-alt"></i> 35 Alunos</span>
+                        <span><i class="uil uil-clock"></i> Segunda e Quarta</span>
+                        <span><i class="uil uil-location-point"></i> Sala 13</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Formulário de Frequência -->
+            <section class="frequencia-section">
+                <div class="filtros">
+                    <div class="data-aula">
+                        <label for="dataAula">Data da Aula:</label>
+                        <input type="date" id="dataAula" class="date-input">
+                    </div>
+                    <button id="salvarFrequencia" class="save-btn">
+                        <i class="uil uil-save"></i>
+                        Salvar Frequência
+                    </button>
+                </div>
+
+                <div class="frequencia-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nº</th>
+                                <th>Nome do Aluno</th>
+                                <th>Presença</th>
+                                <th>Observações</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Ana Silva</td>
+                                <td>
+                                    <div class="presenca-toggle">
+                                        <input type="checkbox" id="presenca1" class="presenca-input" checked>
+                                        <label for="presenca1" class="presenca-label">
+                                            <span class="presente">Presente</span>
+                                            <span class="ausente">Ausente</span>
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+                                    <input type="text" class="observacao-input" placeholder="Adicionar observação...">
+                                </td>
+                                <td>
+                                    <button class="action-btn" title="Histórico">
+                                        <i class="uil uil-history"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Carlos Santos</td>
+                                <td>
+                                    <div class="presenca-toggle">
+                                        <input type="checkbox" id="presenca2" class="presenca-input" checked>
+                                        <label for="presenca2" class="presenca-label">
+                                            <span class="presente">Presente</span>
+                                            <span class="ausente">Ausente</span>
+                                        </label>
+                                    </div>
+                                </td>
+                                <td>
+                                    <input type="text" class="observacao-input" placeholder="Adicionar observação...">
+                                </td>
+                                <td>
+                                    <button class="action-btn" title="Histórico">
+                                        <i class="uil uil-history"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Resumo da Frequência -->
+                <div class="frequencia-resumo">
+                    <div class="resumo-card">
+                        <h3>Total de Alunos</h3>
+                        <span class="valor">35</span>
+                    </div>
+                    <div class="resumo-card">
+                        <h3>Presentes</h3>
+                        <span class="valor">33</span>
+                    </div>
+                    <div class="resumo-card">
+                        <h3>Ausentes</h3>
+                        <span class="valor">2</span>
+                    </div>
+                    <div class="resumo-card">
+                        <h3>% Presença</h3>
+                        <span class="valor">94%</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../assets/js/auth.js"></script>
+    <script src="../assets/js/notifications.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+    <script src="../assets/js/frequencia.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html> 

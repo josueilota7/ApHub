@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - Campus Escolar Virtual</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/cadastro.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <a href="#"><img src="./img/APHub.svg" class="aphub-logo"></a>
+            <div class="theme-toggle">
+                <button id="themeToggle">
+                    <i class="uil uil-sun"></i>
+                    <span>Tema Claro</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="cadastro-card">
+                <h2>Criar Nova Conta</h2>
+                <form id="cadastroForm" class="cadastro-form">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tipo">Tipo de Usuário</label>
+                        <select id="tipo" required>
+                            <option value="">Selecione...</option>
+                            <option value="student">Estudante</option>
+                            <option value="teacher">Professor</option>
+                        </select>
+                    </div>
+                    <div class="form-group student-fields" style="display: none;">
+                        <label for="classe">Classe</label>
+                        <select id="classe">
+                            <option value="">Selecione...</option>
+                            <option value="10">10ª Classe</option>
+                            <option value="11">11ª Classe</option>
+                            <option value="12">12ª Classe</option>
+                            <option value="13">13ª Classe</option>
+                        </select>
+                    </div>
+                    <div class="form-group student-fields" style="display: none;">
+                        <label for="curso">Curso</label>
+                        <select id="curso">
+                            <option value="">Selecione...</option>
+                            <option value="informatica">Informática</option>
+                            <option value="electricidade">Electricidade</option>
+                            <option value="construcao">Construção Civil</option>
+                            <option value="contabilidade">Contabilidade</option>
+                        </select>
+                    </div>
+                    <div class="form-group teacher-fields" style="display: none;">
+                        <label for="disciplina">Disciplina</label>
+                        <select id="disciplina">
+                            <option value="">Selecione...</option>
+                            <option value="TLP">TLP</option>
+                            <option value="TREI">TREI</option>
+                            <option value="SEAC">SEAC</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmarSenha">Confirmar Senha</label>
+                        <input type="password" id="confirmarSenha" required>
+                    </div>
+                    <button type="submit">Criar Conta</button>
+                </form>
+                <div class="login-link">
+                    <p>Já tem uma conta? <a href="../index.html">Fazer Login</a></p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; Mukweto Campus Escolar Virtual. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/cadastro.js"></script>
+</body>
+</html> 
